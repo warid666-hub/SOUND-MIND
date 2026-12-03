@@ -1,0 +1,14 @@
+{
+  "mlp": {
+    "epochs": 80,
+    "demo_fold_acc": 0.5774999856948853
+  },
+  "cnn": {
+    "epochs": 60,
+    "demo_fold_acc": 0.7149999737739563
+  },
+  "cnn2d": {
+    "epochs": 50,
+    "demo_fold_acc": 0.7850000262260437
+  }
+}
